@@ -6,7 +6,7 @@
 
 ```bash
 $ whoami
-rafif
+razka
 
 $ cat interests.txt
 backend development, defensive security, reading logs
@@ -14,7 +14,7 @@ backend development, defensive security, reading logs
 $ go run main.go
 ```
 
-I'm a software engineering student. I spend most of my time in Go, Python and
+Hi, I'm Razka, a software engineering student. I spend most of my time in Go, Python and
 SQL, building small backend things and tools that watch over systems.
 
 <br/>
@@ -23,31 +23,12 @@ SQL, building small backend things and tools that watch over systems.
 
 <img src="https://skillicons.dev/icons?i=go,python,mysql,docker,git,github,linux,vscode&theme=light" alt="stack" />
 
-### Projects
-
-| Project | What it does |
-| :-- | :-- |
-| [SSH Log Analyzer](https://github.com/Raz-Dream/Security-tools) | Reads auth logs and flags suspicious SSH login activity |
-| [File Integrity Monitor](https://github.com/Raz-Dream/Security-tools) | Hashes files and reports unexpected changes |
-| [Web Log Analyzer](https://github.com/Raz-Dream/Security-tools) | Goes through web server logs and surfaces odd traffic patterns |
-
-Python, built from the defender's side.
-
-### Now
-
-- Learning more backend development with Go
-- Working on a REST API project with a dev team
-- Getting better at reading code I didn't write
-
 <br/>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Raz-Dream&show_icons=true&theme=default&title_color=0969da&icon_color=0969da&border_color=d0d7de" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raz-Dream&layout=compact&theme=default&title_color=0969da&border_color=d0d7de" height="150" alt="Top languages" />
-
-<br/><br/>
-
-[GitHub](https://github.com/Raz-Dream) · [LinkedIn](https://www.linkedin.com/in/your-username) · [Email](mailto:your-email@example.com)
+<a href="https://github.com/Raz-Dream"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/your-username"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
