@@ -1,49 +1,41 @@
+<!-- Header Banner (Nuansa Ungu Neon / Gelap) -->
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020b1f,100:0a2a5e&height=140&section=header&text=Rafif%20Anggarazka%20Handrian&fontSize=34&fontColor=cfe9ff&fontAlignY=45&desc=Software%20Engineering%20Student&descAlignY=68&descSize=15&descColor=00b4d8" width="100%" alt="header" />
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25&height=200&section=header&text=Rafif%20Anggarazka%20Handrian&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Backend%20%26%20Defensive%20Security&descAlignY=58&descSize=16" width="100%" />
 </div>
 
-I'm a software engineering student who likes building backend things and
-poking at logs to see what's going on inside a system. Most of my time goes
-into Go, Python, and databases, and lately a fair bit into defensive security.
-
-The theme here is a nod to Persona 3, my favorite game. The Dark Hour, but with
-fewer shadows and more commits.
-
-<br/>
-
-### What I work with
-
-<img src="https://skillicons.dev/icons?i=go,python,mysql,git,github,docker,vscode,linux&theme=dark" alt="stack" />
-
-### Things I've built
-
-- **[SSH Log Analyzer](https://github.com/Raz-Dream/Security-tools)** reads auth logs and flags suspicious SSH login activity.
-- **[File Integrity Monitor](https://github.com/Raz-Dream/Security-tools)** hashes files and reports when something changes unexpectedly.
-- **[Web Log Analyzer](https://github.com/Raz-Dream/Security-tools)** goes through web server logs and surfaces odd traffic patterns.
-
-All three are small Python tools, written from the defender's side.
-
-### Currently
-
-- Learning more backend development with Go
-- Working on a REST API project with a dev team
-- Getting better at reading code that I didn't write
-
-<br/>
-
+<!-- Typing SVG (Ungu Lavender) -->
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Raz-Dream&show_icons=true&hide_border=true&bg_color=020b1f&title_color=00b4d8&icon_color=00b4d8&text_color=cfe9ff" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raz-Dream&layout=compact&hide_border=true&bg_color=020b1f&title_color=00b4d8&text_color=cfe9ff" height="150" alt="Top languages" />
-
-<br/><br/>
-
-[GitHub](https://github.com/Raz-Dream) · [LinkedIn](https://www.linkedin.com/in/your-username) · [Email](mailto:your-email@example.com)
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Backend+Developer+%26+Linux+Enthusiast;Exploring+Blue+Team+%26+System+Security;Building+clean+and+reliable+systems" alt="Typing SVG" />
+  </a>
+</div>
 
 <br/>
 
-<sub>Memento Mori</sub>
-
+<!-- Social Badges (Palet Ungu & Gelap) -->
+<div align="center">
+  <a href="https://instagram.com/razkahh_" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@razkahh__-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://linkedin.com/in/razka-handrian" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Razka%20Handrian-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Raz-Dream" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Raz--Dream-4C1D95?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </div>
+
+---
+
+### 👾 About Me
+
+```yaml
+name: Rafif Anggarazka Handrian
+role: Software Engineering Undergraduate @ ITS
+focus:
+  - Backend Development & System Programming
+  - Defensive Cybersecurity (Blue Team & Log Analysis)
+  - Relational Database Architecture
+environment:
+  os: Windows & Kali Linux 
+  tools: Docker, Git, VS Code
